@@ -1,0 +1,10 @@
+# Machine-specific files. They are created on each machine and never pushed.
+# Nix only sees them through a `path:` flake reference, see README.md.
+/flake.lock
+/hosts/server/disk-device
+/hosts/server/hardware-configuration.nix
+
+# Build outputs
+result
+result-*
+.direnv
