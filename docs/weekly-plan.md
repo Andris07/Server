@@ -3,7 +3,7 @@
 | Week | Topic | Done when |
 |---|---|---|
 | 1 (until Dec 6) | Working base | Caelestia loads, Windows is in GRUB, Ollama runs on the GPU |
-| 2 | SSH with keys | key login works, password login is refused |
+| 2 | SSH with keys, LAN only | key login works, password login is refused |
 | 3 | Backups | a test restore succeeds |
 | 4 | Remote access (Tailscale) | works over mobile data |
 | 5 | AI tuning | model and context size fit 16 GB VRAM |

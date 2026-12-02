@@ -19,9 +19,12 @@
   (`home/andris/hyprland.nix`), plus the Caelestia binds.
 - Caelestia: follow upstream HEAD, never pin an old tag (an old CLI recipe broke
   the build). Only the version label is overridden.
-- No secrets in the repository. Deliver changes as a zip.
+- No secrets in the repository (SSH public keys are fine). Deliver only the
+  changed files unless a full zip is requested.
 - Do not claim a fix works before it was built or confirmed on the machine.
 
 ## Status
+- Installed from the base repository (week 1).
+- Week 2: key-only SSH from private networks. To verify: key login from a client.
 - Windows is listed in GRUB. Ollama, Open WebUI, Jellyfin were reachable.
-- To verify on the machine: build, Caelestia version and startup, keybindings.
+- Not yet confirmed: Caelestia version and startup, keybindings, Ollama on GPU.

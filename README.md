@@ -25,7 +25,8 @@ New here? Start with the [installation guide](docs/installation.md).
 | Ollama | [`ollama.nix`](modules/services/ollama.nix) |
 | Open WebUI | [`open-webui.nix`](modules/services/open-webui.nix) |
 | Jellyfin | [`jellyfin.nix`](modules/services/jellyfin.nix) |
-| SSH | [`openssh.nix`](modules/services/openssh.nix) |
+| SSH settings | [`openssh.nix`](modules/services/openssh.nix) |
+| SSH public keys | [`authorized_keys`](keys/authorized_keys) |
 
 ## Rebuild
 
