@@ -1,3 +1,4 @@
 # SSH public keys allowed to log in as andris, one per line.
 # Public keys only (*.pub). Never put a private key here.
 # Rebuild after editing.
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAk/0DCAoinI6DjS86K+k10yNrUzfjeLWkXtpV2CPMwe yoga 7 laptop
