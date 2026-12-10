@@ -32,6 +32,7 @@
     alpaca
     (callPackage ./pkgs/open-webui-desktop.nix { })
     jellyfin-desktop
+    claude-code
 
     # Desktop utilities
     alacritty
