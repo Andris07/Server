@@ -9,14 +9,15 @@
     port = 11434;
     user = "ollama";
 
-    # RX 9070 is gfx1201. Set rocmOverrideGfx only if ROCm does not detect it.
-  };
+    environmentVariables =
+    {
+      OLLAMA_FLASH_ATTENTION = "1";
+      OLLAMA_KV_CACHE_TYPE = "q8_0";
+      OLLAMA_CONTEXT_LENGTH = "65536";
+      OLLAMA_NUM_PARALLEL = "1";
+    };
 
-  environmentVariables =
-  {
-    OLLAMA_FLASH_ATTENTION = "1";
-    OLLAMA_KV_CACHE_TYPE = "q8_0";
-    OLLAMA_CONTEXT_LENGTH = "65536";
+    # RX 9070 is gfx1201. Set rocmOverrideGfx only if ROCm does not detect it.
   };
 
   # /var/lib/ollama is a separate Btrfs mount point (disko.nix). With DynamicUser,
