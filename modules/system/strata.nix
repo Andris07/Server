@@ -9,6 +9,7 @@
   fileSystems."/home/andris/strata-models" =
   {
     device = "/var/lib/strata";
+    fsType = "none";
     options = [ "bind" ];
     depends = [ "/var/lib/strata" ];
   };
