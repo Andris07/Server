@@ -5,6 +5,7 @@
     ./git.nix
     ./hyprland.nix
     ./shell.nix
+    ./srata.nix
   ];
 
   home.username = "andris";

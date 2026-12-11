@@ -79,6 +79,10 @@ in
                     mountpoint = "/var/lib/jellyfin";
                     mountOptions = [ "compress=zstd" "noatime" ];
                   };
+                  "/strata" = {
+                    mountpoint = "/var/lib/strata";
+                    mountOptions = [ "compress=zstd" "noatime" ];
+                  };
                 };
               };
             };

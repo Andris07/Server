@@ -40,6 +40,7 @@ in
     ../../modules/system/locale.nix
     ../../modules/system/networking.nix
     ../../modules/system/nix.nix
+    ../../modules/system/strata.nix
     ../../modules/system/users.nix
     ../../modules/system/zram.nix
   ];
