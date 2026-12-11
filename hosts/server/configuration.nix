@@ -46,6 +46,8 @@ in
 
   networking.hostName = "server";
 
+  programs.nix-ld.enable = true;
+
   # Release of the first installation. Do not change it on upgrades.
   system.stateVersion = "26.05";
 }
