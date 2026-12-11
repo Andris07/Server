@@ -21,6 +21,7 @@ in
     # Git Bash-like prompt that shows the current branch
     initExtra =
     ''
+      export PATH="/home/andris/.local/bin:$PATH"
       source ${pkgs.git}/share/bash-completion/completions/git-prompt.sh
       PS1='\[\e[32m\]\u@\h\[\e[0m\]:\[\e[34m\]\w\[\e[33m\]$(__git_ps1 " (%s)")\[\e[0m\]\$ '
     '';
