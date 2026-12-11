@@ -27,6 +27,8 @@
     firefox
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     obsidian
+    ytui-music
+    mpv
 
     # AI and Media utilities
     alpaca
