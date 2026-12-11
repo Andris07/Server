@@ -5,4 +5,11 @@
 {
   # The subvolume is mounted as root, so the user needs ownership of it
   systemd.tmpfiles.rules = [ "d /var/lib/strata 0755 andris users - -" ];
+
+  fileSystems."/home/andris/strata-models" =
+  {
+    device = "/var/lib/strata";
+    options = [ "bind" ];
+    depends = [ "/var/lib/strata" ];
+  };
 }
