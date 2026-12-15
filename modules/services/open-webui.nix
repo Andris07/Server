@@ -17,6 +17,9 @@
     };
   };
 
+  # Not started at boot. Start and stop it with the aliases in home/andris/shell.nix
+  systemd.services.open-webui.wantedBy = lib.mkForce [ ];
+
   # Static user for the same reason as Ollama (separate mount point)
   users.users.open-webui =
   {

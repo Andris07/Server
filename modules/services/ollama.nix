@@ -24,6 +24,9 @@
   # systemd would try to move it under /var/lib/private, which fails on a mount point.
   systemd.services.ollama.serviceConfig.DynamicUser = lib.mkForce false;
 
+  # Not started at boot. Start and stop it with the aliases in home/andris/shell.nix
+  systemd.services.ollama.wantedBy = lib.mkForce [ ];
+
   # The service sandbox lists this directory as writable,
   # so it has to exist before the service starts.
   systemd.tmpfiles.rules = [ "d /var/lib/ollama/models 0700 ollama ollama - -" ];

@@ -14,6 +14,14 @@ in
     shellAliases =
     {
       ll = "ls -lah";
+
+      ollama-on = "systemctl start ollama";
+      ollama-off = "systemctl stop ollama";
+      webui-on = "systemctl start open-webui";
+      webui-off = "systemctl stop open-webui";
+      jellyfin-on = "systemctl start jellyfin";
+      jellyfin-off = "systemctl stop jellyfin";
+
       rebuild = "sudo nixos-rebuild switch --flake ${repo}#server";
       update = "nix flake update --flake ${repo}";
     };
