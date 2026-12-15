@@ -31,7 +31,6 @@
     mpv
 
     # AI and Media utilities
-    alpaca
     (callPackage ./pkgs/open-webui-desktop.nix { })
     jellyfin-desktop
     claude-code
