@@ -39,5 +39,6 @@ in
     enable = true;
     package = shell;
     cli.enable = true;
+    systemd.enable = false;
   };
 }

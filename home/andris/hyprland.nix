@@ -32,6 +32,9 @@
       hl.on("hyprland.start", function()
         hl.exec_cmd("wl-paste --type text --watch cliphist store")
         hl.exec_cmd("wl-paste --type image --watch cliphist store")
+        if os.getenv("CAELESTIA_SHELL") == "1" then
+          hl.exec_cmd("caelestia shell -d")
+        end
       end)
 
       -- Applications
