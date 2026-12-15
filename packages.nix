@@ -35,6 +35,12 @@
     jellyfin-desktop
     claude-code
 
+    (import ./pkgs/hermes-agent.nix
+    {
+      inherit inputs;
+      system = pkgs.stdenv.hostPlatform.system;
+    })
+
     # Desktop utilities
     alacritty
     fuzzel
